@@ -1,5 +1,5 @@
 #include <Arduino.h>
-
+#include <Servo.h>
 
 #define IR_PIN 34          
 #define S0 14
@@ -116,3 +116,4 @@ void loop() {
     motorJalan(); 
   }
 }
+
